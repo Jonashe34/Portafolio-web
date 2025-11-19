@@ -1,0 +1,242 @@
+/* ------------------------------------------- */
+/* ESPACIADO GLOBAL PARA QUE NADA SE CORTE */
+/* ------------------------------------------- */
+html {
+  scroll-padding-top: 140px; /* deja espacio al navegar con anchors */
+}
+
+/* ------------------------------------------- */
+/* FUENTES & ESTILOS GENERALES */
+/* ------------------------------------------- */
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+  background: #0f0f0f;
+  scroll-behavior: smooth;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ------------------------------------------- */
+/* NAVBAR */
+/* ------------------------------------------- */
+.navbar {
+  width: 100%;
+  background: rgba(0, 0, 0, 0.65);
+  backdrop-filter: blur(10px);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 70px; /* ← MÁS ESPACIO A LA DERECHA */
+  position: fixed;
+  top: 0;
+  z-index: 100;
+  box-sizing: border-box; /* ← evita recortes del contenido interno */
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+.nav-links a {
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #8b5cf6;
+}
+
+/* ------------------------------------------- */
+/* HERO CON EFECTO GLASS */
+/* ------------------------------------------- */
+.hero {
+  height: 100vh;
+  background: url("imgn/tec.jpg") no-repeat center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(10, 10, 10, 0.55);
+  backdrop-filter: blur(4px);
+}
+
+.hero-content {
+  z-index: 2;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+}
+
+.name {
+  color: #c084fc;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+}
+
+/* BOTONES */
+.btn-group {
+  margin-top: 25px;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.btn {
+  padding: 12px 25px;
+  background: #8b5cf6;
+  color: white;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.25s;
+}
+
+.btn:hover {
+  transform: scale(1.08);
+  background: #a78bfa;
+}
+
+.btn.small {
+  padding: 8px 18px;
+}
+
+/* ------------------------------------------- */
+/* SOBRE MÍ */
+/* ------------------------------------------- */
+.about {
+  max-width: 900px;
+  margin: 80px auto;
+  background: #1a1a1a;
+  padding: 40px;
+  border-radius: 18px;
+  text-align: center;
+}
+
+.profile-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border: 4px solid #8b5cf6;
+}
+
+/* ------------------------------------------- */
+/* HABILIDADES */
+/* ------------------------------------------- */
+.skills-section {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #1a1a1a;
+  padding: 40px;
+  border-radius: 18px;
+}
+
+.skill {
+  margin-bottom: 20px;
+}
+
+.skill-bar {
+  width: 100%;
+  height: 12px;
+  background: #333;
+  border-radius: 20px;
+  position: relative;
+}
+
+.skill-bar span {
+  height: 100%;
+  background: #8b5cf6;
+  display: block;
+  border-radius: 20px;
+  animation: grow 2s ease;
+}
+
+@keyframes grow {
+  from { width: 0; }
+}
+
+/* ------------------------------------------- */
+/* PROYECTOS */
+/* ------------------------------------------- */
+.projects-section {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.project-card {
+  background: #1d1d1d;
+  padding: 20px;
+  border-radius: 16px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: scale(1.04);
+  background: #242424;
+}
+
+.project-card img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+/* ------------------------------------------- */
+/* CONTACTO */
+/* ------------------------------------------- */
+.contact-section {
+  margin: 70px 0;
+  text-align: center;
+}
+
+/* ARREGLO DEFINITIVO PARA QUE NO SE CORTE */
+#contacto {
+  scroll-margin-top: 180px; /* asegura espacio al navegar */
+  padding-top: 40px;        /* evita que el título quede pegado arriba */
+}
+
+.email {
+  color: #c084fc;
+}
+
+/* ------------------------------------------- */
+/* FOOTER */
+/* ------------------------------------------- */
+footer {
+  padding: 20px;
+  background: #111;
+  text-align: center;
+  color: #aaa;
+}
